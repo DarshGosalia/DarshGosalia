@@ -43,19 +43,6 @@ Passionate about **AI agent systems, Graph-RAG, and multi-agent orchestration** 
 ![n8n](https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=OmkarKudalkar23&theme=radical&hide_border=true&background=0D1117&stroke=E63946&ring=E63946&fire=FFD60A&currStreakLabel=E63946"/>
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OmkarKudalkar23&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0D1117"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmkarKudalkar23&layout=compact&theme=radical&hide_border=true&bg_color=0D1117"/>
-</p>
-
----
-
 <p align="center">
   <i>⚡ Always exploring the intersection of AI agents, graph-based retrieval, and delightful product engineering.</i>
 </p>
